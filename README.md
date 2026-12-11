@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Yoonseol (Winter) Jang
 
-I build predictive models, LLM agents, and data pipelines for financial and behavioral data. I'm an M.S. in Data Science student at NYU, working on mortgage risk modeling through a capstone with KKR. Previously, I developed LLM agents and data pipelines as a Data Trading Analyst Intern at Quantbot Technologies.
+I build predictive models, LLM agents, and data pipelines for financial and behavioral data. I'm an M.S. in Data Science student at NYU, working on mortgage risk modeling through a capstone with KKR. Previously, I developed LLM agents and data pipelines as a Data Trading Analyst Intern at Quantbot Technologies, and I'm returning to Quantbot as a Data Scientist Intern in Spring 2027.
 
 ## 🚀 About Me
 
@@ -21,6 +21,7 @@ I build predictive models, LLM agents, and data pipelines for financial and beha
 | Project | Description |
 |---------|-------------|
 | **KKR — Mortgage Prepayment & Credit Risk Modeling** <br> *NYU MSDS Capstone · In progress* <br> `Python` `SQL` `Snowflake` `Logistic Regression` | Developing loan-level models to predict non-QM mortgage prepayment and default probabilities and estimate loss severity using monthly performance data and macroeconomic indicators. Investigating how refinancing incentives, prepayment penalties, and borrower characteristics influence outcomes. |
+| **Anti-Collapse Criteria for Physics JEPA** <br> *NYU Deep Learning team project · In progress* <br> `PyTorch` `JEPA` `VICReg` `SIGReg` | Designing criteria that keep a self-supervised JEPA encoder from collapsing on The Well's active-matter simulations, and evaluating the frozen encoders with linear and kNN probes on the physical parameters. |
 
 ### LLM Research
 
