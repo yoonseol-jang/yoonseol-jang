@@ -14,42 +14,42 @@ I build predictive models, LLM agents, and data pipelines for financial and beha
 
 ## 📂 Featured Projects
 
-[Currently Working On](#currently-working-on) · [LLM Research](#llm-research) · [Quantitative Modeling](#quantitative-modeling) · [ML & Recommender Systems](#ml--recommender-systems) · [Applied ML & Engineering](#applied-ml--engineering)
+[Currently Working On](#currently-working-on) · [LLM & NLP](#llm--nlp) · [Quantitative Modeling](#quantitative-modeling) · [ML & Statistics](#ml--statistics) · [Data Engineering](#data-engineering)
 
 ### Currently Working On
 
 | Project | Description |
 |---------|-------------|
-| **KKR — Mortgage Prepayment & Credit Risk Modeling** <br> *NYU MSDS Capstone · In progress* <br> `Python` `SQL` `Snowflake` `Logistic Regression` | Developing loan-level models to predict non-QM mortgage prepayment and default probabilities and estimate loss severity using monthly performance data and macroeconomic indicators. Investigating how refinancing incentives, prepayment penalties, and borrower characteristics influence outcomes. |
-| **Anti-Collapse Criteria for Physics JEPA** <br>*In progress*<br> `PyTorch` `JEPA` `VICReg` `SIGReg` | Designing criteria that keep a self-supervised JEPA encoder from collapsing on The Well's active-matter simulations, and evaluating the frozen encoders with linear and kNN probes on the physical parameters. |
+| **KKR — Mortgage Prepayment & Credit Risk Modeling** <br> *NYU MSDS Capstone · In progress* <br> `Snowflake SQL` `Logistic Regression` `EM Algorithm` `Transition Matrices` | Building loan-level logistic-regression models of monthly prepayment for a non-QM mortgage portfolio, separating turnover from refinancing with an EM update, plus delinquency transition matrices validated across out-of-time folds. |
+| **Anti-Collapse Criteria for Physics JEPA** <br>*In progress* <br> `PyTorch` `Self-Supervised Learning` `JEPA` `VICReg` | Designing criteria that keep a self-supervised JEPA encoder from collapsing on The Well's active-matter simulations, and evaluating the frozen encoders with linear and kNN probes on the physical parameters. |
 
-### LLM Research
+### LLM & NLP
 
 | Project | Description |
 |---------|-------------|
-| **Do Fine-Tuned LLMs Follow the Document or Their Memory?** `Python` `PyTorch` `Llama 3.2` `LoRA` `FinQA` | Fine-tuned Llama-3.2-3B with LoRA on FinQA and tested it on familiar financial reports with one number changed. Fine-tuning added 27–42 points on held-out companies, but answer-only models lost ~9.5 points when a familiar number changed. Models that wrote an executable calculation lost only 1–2 points. |
+| **Do Fine-Tuned LLMs Follow the Document or Their Memory?** <br> `Llama 3.2` `LoRA Fine-Tuning` `LLM Evaluation` `FinQA` | Fine-tuned Llama-3.2-3B with LoRA on FinQA and tested it on familiar financial reports with one number changed. Fine-tuning added 27–42 points on held-out companies, but answer-only models lost ~9.5 points when a familiar number changed. Models that wrote an executable calculation lost only 1–2 points. |
+| **Infrastructure Disruption Detection from News** <br> `NLP` `Text Classification` `K-means` `AWS EC2` | Automated the identification of COVID-related infrastructure-project disruptions from news for a World Bank project. Combined text classification and clustering with an interactive monitoring dashboard. Combined four classifiers to flag delayed deals at 86% accuracy (0.72 F1), with human-in-the-loop review. |
 
 ### Quantitative Modeling
 
 | Project | Description |
 |---------|-------------|
-| **[Portfolio Optimization with Transaction Costs](https://github.com/yoonseol-jang/convex-portfolio-optimization)** <br> `Python` `CVXPY` `MPI` | Reformulated Max-Sharpe and CVaR optimization as convex programs, improving CVaR solver reliability from ~21% to 100% in backtests. Evaluated portfolio performance under transaction costs. |
-| **Natural Gas Price Forecasting** <br> `Python` `PCA` `Regression` `Bloomberg` | Forecasted natural gas prices using weather, storage, and macroeconomic indicators. Combined PCA and regression with walk-forward validation across forecast horizons. |
+| **[Portfolio Optimization with Transaction Costs](https://github.com/yoonseol-jang/convex-portfolio-optimization)** <br> `Convex Optimization` `CVaR` `CVXPY` `MPI` | Reformulated Max-Sharpe and CVaR optimization as convex programs, improving CVaR solver reliability from ~21% to 100% in backtests. Evaluated portfolio performance under transaction costs. Profiled the backtest and sped it up 5.28x with a NumPy + MPI rewrite. |
+| **Natural Gas Price Forecasting** <br> `Time-Series Forecasting` `PCA` `SVR` `Backtesting` | Forecasted week-ahead Henry Hub prices from weather, production, storage, demand, and macroeconomic features. Compared linear, Ridge, PCR, and SVR models in rolling out-of-sample backtests; linear SVR reduced RMSE 5% versus a last-observed-price baseline. |
 
-### ML & Recommender Systems
+### ML & Statistics
 
 | Project | Description |
 |---------|-------------|
 | **[Book Recommendation System](https://github.com/yoonseol-jang/goodreads-recommendation-system)** <br> `PySpark` `ALS` `MinHash LSH` `GCP Dataproc` | Implemented a distributed recommendation pipeline for a dataset of 223M user–book interactions using PySpark on GCP Dataproc. On a reproducible 3% user sample, implicit ALS improved MAP by 76% over a popularity baseline. |
-| **[Grocery Reorder Prediction (Instacart)](https://github.com/yoonseol-jang/instacart-reorder-prediction)** <br> `Python` `scikit-learn` `XGBoost` `Cross-Validation` | Compared five grocery reorder models using 37 shared features and user-grouped cross-validation, with random forest achieving held-out ROC-AUC of 0.91. Examined how item-level and basket-level metrics affect model selection. |
+| **[Grocery Reorder Prediction (Instacart)](https://github.com/yoonseol-jang/instacart-reorder-prediction)** <br> `scikit-learn` `XGBoost` `Optuna` `Cross-Validation` | Compared four classifiers against a recency baseline using 37 shared features and user-grouped cross-validation, with random forest achieving held-out ROC-AUC of 0.91. Examined how item-level and basket-level metrics affect model selection. |
+| **[Professor Rating Analysis (RateMyProfessor)](https://github.com/yoonseol-jang/ratemyprofessor-analysis)** <br> `Hypothesis Testing` `Bootstrap` `Logistic Regression` `Ridge Regression` | Examined rating differences and predictors across 70,000+ professor records using hypothesis tests and regression. Modeled average ratings and students' willingness to take a professor again using teaching tags and other observed characteristics. |
 
-### Applied ML & Engineering
+### Data Engineering
 
 | Project | Description |
 |---------|-------------|
-| **Infrastructure Disruption Detection from News** <br> `TF-IDF` `Logistic Regression` `K-means` `AWS EC2` | Automated the identification of COVID-related infrastructure-project disruptions from news for a World Bank project. Combined text classification and clustering with an interactive monitoring dashboard. |
-| **[NYC Traffic Crash Analysis](https://github.com/yoonseol-jang/distributed-etl-urban-crash-analysis)** <br> `Hadoop` `Hive` `GCP Dataproc` `Negative Binomial` | Integrated collision, traffic, ride-hailing, and weather data using Hadoop and Hive on GCP Dataproc. Estimated associations between adverse weather and hourly crash counts through count regression, controlling for traffic volume and time of day. |
-| **[Professor Rating Analysis (RateMyProfessor)](https://github.com/yoonseol-jang/ratemyprofessor-analysis)** <br> `Permutation Testing` `Logistic Regression` `Ridge Regression` | Examined rating differences and predictors across 70,000+ professor records using hypothesis tests and regression. Modeled average ratings and students' willingness to take a professor again using teaching tags and other observed characteristics. |
+| **[NYC Traffic Crash Analysis](https://github.com/yoonseol-jang/distributed-etl-urban-crash-analysis)** <br> `Java MapReduce` `Hive` `GCP Dataproc` `Negative Binomial` | Integrated collision, traffic, ride-hailing, and weather data using Hadoop and Hive on GCP Dataproc. Estimated associations between adverse weather and hourly crash counts through count regression, controlling for traffic volume and time of day. |
 
 ---
 
