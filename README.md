@@ -14,14 +14,19 @@ I build predictive models, LLM agents, and data pipelines for financial and beha
 
 ## 📂 Featured Projects
 
-[Currently Working On](#currently-working-on) · [Quantitative Modeling](#quantitative-modeling) · [ML & Recommender Systems](#ml--recommender-systems) · [Applied ML & Engineering](#applied-ml--engineering)
+[Currently Working On](#currently-working-on) · [LLM Research](#llm-research) · [Quantitative Modeling](#quantitative-modeling) · [ML & Recommender Systems](#ml--recommender-systems) · [Applied ML & Engineering](#applied-ml--engineering)
 
 ### Currently Working On
 
 | Project | Description |
 |---------|-------------|
 | **KKR — Mortgage Prepayment & Credit Risk Modeling** <br> *NYU MSDS Capstone · In progress* <br> `Python` `SQL` `Snowflake` `Logistic Regression` | Developing loan-level models to predict non-QM mortgage prepayment and default probabilities and estimate loss severity using monthly performance data and macroeconomic indicators. Investigating how refinancing incentives, prepayment penalties, and borrower characteristics influence outcomes. |
-| **Do Fine-Tuned LLMs Follow the Document or Their Memory?** <br> *NLP Research · In progress* <br> *Planned:* `Python` `PyTorch` `Llama 3.2` `LoRA` `RAG` | Investigating whether fine-tuning on questions a model can already answer without documents reduces its reliance on supplied evidence. Comparing base Llama 3.2 3B with multiple LoRA conditions using modified numerical evidence. |
+
+### LLM Research
+
+| Project | Description |
+|---------|-------------|
+| **Do Fine-Tuned LLMs Follow the Document or Their Memory?** <br> *NYU NLP final project · co-authored* <br> `Python` `PyTorch` `Llama 3.2` `LoRA` `FinQA` | Fine-tuned Llama-3.2-3B with LoRA on FinQA and tested it on familiar financial reports with one number changed. Fine-tuning added 27–42 points on held-out companies, but answer-only models lost ~9.5 points when a familiar number changed. Models that wrote an executable calculation lost only 1–2 points. |
 
 ### Quantitative Modeling
 
