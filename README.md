@@ -35,7 +35,7 @@ I build predictive models, LLM agents, and data pipelines for financial and beha
 | Project | Description |
 |---------|-------------|
 | **[Portfolio Optimization with Transaction Costs](https://github.com/yoonseol-jang/convex-portfolio-optimization)** <br> `Convex Optimization` `CVaR` `CVXPY` `MPI` | Reformulated Max-Sharpe and CVaR optimization as convex programs, improving CVaR solver reliability from ~21% to 100% in backtests. Evaluated portfolio performance under transaction costs. Profiled the backtest and sped it up 5.28x with a NumPy + MPI rewrite. |
-| **Natural Gas Price Forecasting** <br> `Time-Series Forecasting` `PCA` `SVR` `Backtesting` | Forecasted week-ahead Henry Hub prices from weather, production, storage, demand, and macroeconomic features. Compared linear, Ridge, PCR, and SVR models in rolling out-of-sample backtests; linear SVR reduced RMSE 5% versus a last-observed-price baseline. |
+| **Natural Gas Price Forecasting** <br> `Time-Series Forecasting` `PCA` `SVR` `Backtesting` | Forecasted week-ahead Henry Hub prices from weather, production, storage, demand, and macroeconomic features built on Bloomberg and S&P Global data. Compared linear, Ridge, PCR, and SVR models in rolling out-of-sample backtests; linear SVR reduced RMSE 5% versus a last-observed-price baseline. |
 
 ### ML & Statistics
 
