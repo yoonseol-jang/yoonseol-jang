@@ -21,13 +21,13 @@ I build predictive models, LLM agents, and data pipelines for financial and beha
 | Project | Description |
 |---------|-------------|
 | **KKR — Mortgage Prepayment & Credit Risk Modeling** <br> *NYU MSDS Capstone · In progress* <br> `Python` `SQL` `Snowflake` `Logistic Regression` | Developing loan-level models to predict non-QM mortgage prepayment and default probabilities and estimate loss severity using monthly performance data and macroeconomic indicators. Investigating how refinancing incentives, prepayment penalties, and borrower characteristics influence outcomes. |
-| **Anti-Collapse Criteria for Physics JEPA** <br> *NYU Deep Learning team project · In progress* <br> `PyTorch` `JEPA` `VICReg` `SIGReg` | Designing criteria that keep a self-supervised JEPA encoder from collapsing on The Well's active-matter simulations, and evaluating the frozen encoders with linear and kNN probes on the physical parameters. |
+| **Anti-Collapse Criteria for Physics JEPA** <br>*In progress*<br> `PyTorch` `JEPA` `VICReg` `SIGReg` | Designing criteria that keep a self-supervised JEPA encoder from collapsing on The Well's active-matter simulations, and evaluating the frozen encoders with linear and kNN probes on the physical parameters. |
 
 ### LLM Research
 
 | Project | Description |
 |---------|-------------|
-| **Do Fine-Tuned LLMs Follow the Document or Their Memory?** <br> *NYU NLP final project · co-authored* <br> `Python` `PyTorch` `Llama 3.2` `LoRA` `FinQA` | Fine-tuned Llama-3.2-3B with LoRA on FinQA and tested it on familiar financial reports with one number changed. Fine-tuning added 27–42 points on held-out companies, but answer-only models lost ~9.5 points when a familiar number changed. Models that wrote an executable calculation lost only 1–2 points. |
+| **Do Fine-Tuned LLMs Follow the Document or Their Memory?** `Python` `PyTorch` `Llama 3.2` `LoRA` `FinQA` | Fine-tuned Llama-3.2-3B with LoRA on FinQA and tested it on familiar financial reports with one number changed. Fine-tuning added 27–42 points on held-out companies, but answer-only models lost ~9.5 points when a familiar number changed. Models that wrote an executable calculation lost only 1–2 points. |
 
 ### Quantitative Modeling
 
